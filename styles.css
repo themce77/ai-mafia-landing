@@ -1,0 +1,14 @@
+:root {
+  --color-primary: #3B5BDB;
+  --color-bg: #FFFFFF;
+  --color-text: #1A1A2E;
+  --font-size-base: 16px;
+}
+
+.empty-section {
+  min-height: 200px;
+  border: 2px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
